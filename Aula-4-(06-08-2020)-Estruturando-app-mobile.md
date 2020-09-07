@@ -25,12 +25,12 @@ Resumo dos últimos dias da NLW da Rocketseat.
 
 Para o desenvolvimento mobile iremos utilizar a biblioteca expo, para criar o projeto mobile digite no PowerShell:
 
-```bash
+```typescript
 expo init mobile
 ```
 E escolha a opção:
 
-```bash
+```typescript
 blank (TypeScript)    same as blank but with TypeScript configuration
 ```
 <h1 align="center">
@@ -41,19 +41,19 @@ blank (TypeScript)    same as blank but with TypeScript configuration
 
 Quando criamos um projeto React Native que não seja pelo Expo, é possível iniciar um projeto React Native com Typescript, executando o comando:
 
-```bash
+```typescript
 npx react-native init authrn --template react-native-template-typescript
 ```
  
 Com npx ele busca o pacote na web instala na sua máquina na versão mais atualizada, executa o comando react-native, deixa em cache por um tempo e depois desinstala, dessa forma você não precisa ficar com o react-native cli na node_modules principal da sua máquina. O template Typescript vem da flag: --template react-native-template-typescript. Porém a estrutura do projeto e as estratégias do desenvolvimento da aplicação diferem.
  <h1 align="center">
     <img alt="Image" width="500" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/typescriptflag.png" />
-    <br>
+    
 </h1>
 
 Repare principalmente que o projeto expo não tem as pasta android e ios. No projeto criado pelo npm, ao querer depurar o app pelo emulador é necessário, para instalação do app no emulador, emitir o comando:
 
-```bash
+```typescript
 npx react-native run-android
 ```
 
@@ -62,7 +62,7 @@ Como no projeto expo não existe a pasta android, acontece o seguinte erro:
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/androiderro.png" />
 </h1>
 
-```bash
+```typescript
 error Android project not found. Are you sure this is a React Native project? If your Android files are located in a non-standard location (e.g. not inside 'android' folder), consider setting `project.android.sourceDir` option to point to a new location. Run CLI with --verbose flag for more details.
 ```
 
@@ -78,21 +78,21 @@ No projeto Expo, que faz a interface com o navegador é o Metro Builder pelo nav
 
 Dentro da pasta do projeto digite:
 
-```bash
+```typescript
 yarn add expo OU npm install expo
 ```
   <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/installexpo.png" />
-    <br>
+    
 </h1>
 
 Depois digite:
-```bash
+```typescript
 yarn start OU npm start
 ```
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/startmobile.png" />
-    <br>
+    
 </h1>
 
 Que vai abrir o browser para visualizar os logs da aplicação, quais celulares disponíveis estão debugando, etc. 
@@ -106,7 +106,7 @@ Quais celulares disponíveis estão debugando, etc.
 </h1>
  
 Para listar emuladores podemos aplicar o comando:
-```bash
+```typescript
 emulator –list-avds
 ```
 <h1 align="center">
@@ -115,12 +115,12 @@ emulator –list-avds
 
 
 E para iniciar um emulador:
-```bash
+```typescript
 emulator –avd Nome_Emulador
 ```
 
 O importante é o endereço abaixo que permite testarmos a aplicação:
-```bash
+```typescript
 exp://192.168.0.101:19000
 ```
 
@@ -129,7 +129,7 @@ Para testar com o QR Code temos que instalar o app Expo cliente no celular:
     <img alt="Image" width="200" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/qrcode.png" />
 </h1>
 
-```bash
+```typescript
 To run the app with live reloading, choose one of:
     -Scan the QR code above with the Expo app (Android) or the Camera app (iOS).
     -Press a for Android emulator, or w to run on web.
@@ -177,7 +177,7 @@ No arquivo principal App.tsx vamos prepara-lo para receber o componente Landing.
 A vantagem do Fragment é que não irá renderizar mais uma View, pois de Landing já está retornando outra View.
 
 Para instalar as fontes usadas no projeto Web (Archivo e Poppins) faça o seguinte comando:
-```bash
+```typescript
 expo install @expo-google-fonts/archivo @expo-google-fonts/poppins
 ```
 <h1 align="center">
@@ -185,7 +185,7 @@ expo install @expo-google-fonts/archivo @expo-google-fonts/poppins
 </h1>
 
 Após feito isso, na página App.tsx importe as fontes e o módulo AppLoading:
-```bash
+```typescript
 import { AppLoading } from 'expo'
 import { Archivo_400Regular, Archivo_700Bold, useFonts } from '@expo-google-fonts/archivo'
 import { Poppins_400Regular, Poppins_600SemiBold } from '@expo-google-fonts/poppins'
@@ -202,7 +202,7 @@ Por fim, é so utilizar nas StyleSheets de qualquer página.
  
 Inicialmente, para criar os botões podemos utilizar o TouchableOpacity, importando do React Native.
 
-```bash
+```typescript
 import {View, Image, Text, TouchableOpacity} from 'react-native'
 ```
 
@@ -214,7 +214,7 @@ E aplicando nos botões ficaria como abaixo. Repare que o style recebe um array 
 ### Rota no React Native
 
 Para navegar vamos instalar a biblioteca React Native digitando:
-```bash
+```typescript
 yarn add @react-navigation/native OU npm install @react-navigation/native
 ```
 <h1 align="center">
@@ -223,7 +223,7 @@ yarn add @react-navigation/native OU npm install @react-navigation/native
 
 
 Depois temos que instalar as dependências em relação ao expo:
-```bash
+```typescript
 expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
 ```
 <h1 align="center">
@@ -238,14 +238,14 @@ A 3 tipos principais de navegação React:
 
 Precisamos instalar então a navegação stack e bottomtabs:
 
-```bash
+```typescript
 yarn add @react-navigation/stack OU npm install @react-navigation/stack
 ```
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/navigationstack.png" />
 </h1>
 
-```bash
+```typescript
 yarn add @react-navigation/bottom-tabs
 ```
 <h1 align="center">
@@ -277,12 +277,12 @@ Poderia ter sido utilizado o icons do:
 
 
 Qualquer deles pode ser acessado pela biblioteca do expo:
-```bash
+```typescript
 import { Ionicons } from '@expo/vector-icons'
 import { Feather } from '@expo/vector-icons';
 ```
 
-```bash
+```typescript
 <Ionicons name="ios-easel" size={20} color= '#fff'/>
 <Feather name="filter" size={20} color="#fff" />
 ```
@@ -306,7 +306,7 @@ As duas páginas devem conter conteúdo similar que irá ter o conteúdo (index.
 
 Com isso, já podemos navegar. Na página Landing import useNavigation da React Navigation:
 
-```bash
+```typescript
 import { useNavigation } from '@react-navigation/native'
 ```
 
