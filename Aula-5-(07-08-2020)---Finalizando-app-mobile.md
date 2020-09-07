@@ -48,7 +48,7 @@ O IP que utilizamos é o disponibilizado pelo Metro Bundler abaixo que permite t
 Isso é necessário pois o localhost pode não ser acessível na rede, então é necessário utilizar o IP. Em um terminal paralelo, navegue até a pasta do servidor e inicie-o com o comando yarn start. Depois teste com o Insomnia a conexão:
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/Insomnia.png" />
-    <br>
+    
 </h1>
 
 A chamada da API na aplicação mobile é idêntica a da web.
@@ -114,12 +114,12 @@ Temos que criar a propriedade no componente TeacherItem para sabermos quando foi
 
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/TeacherItem.png" />
-    <br>
+    
 </h1> 
 
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/TeacherItem2.png" />
-    <br>
+    
 </h1> 
 
 
@@ -127,7 +127,7 @@ O favoriteArray.push adiciona o item no Array de favorito, o splice remove o con
 
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/favoriteArray.png" />
-    <br>
+    
 </h1> 
 
 Na página TeacherList precisamos de uma variável constante de estado, para acompanhar as mudança no controle salvando a id do professor.
@@ -137,6 +137,6 @@ const [favorites, setFavorites] = useState<number[]>([]);
 ```
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/TeacherList.png" />
-    <br>
+    
 </h1> 
     
