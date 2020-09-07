@@ -1,5 +1,3 @@
-# Aula 4 (06/08/2020) - Estruturando app mobile
-
 ### Videos Youtube
 2. Trilha OmniStack
 - [Trilha OmniStack Aula 2](https://www.youtube.com/watch?v=TjUO72eAtog)
