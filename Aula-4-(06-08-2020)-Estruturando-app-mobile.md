@@ -16,7 +16,9 @@ Resumo dos últimos dias da NLW da Rocketseat.
 
 ### GitHub Pages
 
+[GitHub Pages: Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
 [GitHub Pages Web](https://shyoutarou.github.io/NLW2_Web/)
+
 
 
 ## Interface Mobile
