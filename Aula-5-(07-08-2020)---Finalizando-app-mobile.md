@@ -20,11 +20,14 @@ Trilha OmniStack
 - [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
 
 </details>
-### GitHub Pages
 
-- [GitHub Pages: Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
-- [GitHub Pages Web](https://shyoutarou.github.io/NLW2_Web/)
+<details>
+ <summary>GitHub Pages</summary>
 
+- [Web](https://shyoutarou.github.io/NLW2_Web/)
+- [Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
+
+</details>
 
 ## Conectando Mobile
 
