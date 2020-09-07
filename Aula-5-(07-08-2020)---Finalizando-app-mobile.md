@@ -1,5 +1,3 @@
-# Aula 5 (07/08/2020) - Finalizando app mobile
-
 ### Videos Youtube
 2. Trilha OmniStack
 - [Trilha OmniStack Aula 2](https://www.youtube.com/watch?v=TjUO72eAtog)
