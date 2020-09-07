@@ -1,19 +1,25 @@
-### Videos Youtube
-2. Trilha OmniStack
+<details>
+ <summary>Videos Youtube</summary>
+
+Trilha OmniStack
+- [Trilha OmniStack Aula 1](https://www.youtube.com/watch?v=AC7fGkJRYNw)
 - [Trilha OmniStack Aula 2](https://www.youtube.com/watch?v=TjUO72eAtog)
+- [Trilha OmniStack Aula 3](https://www.youtube.com/watch?v=ytVJxv0OPEA)
 - [Trilha OmniStack Aula 4](https://www.youtube.com/watch?v=_sZzCcf87j0)
 - [Trilha OmniStack Aula 5](https://www.youtube.com/watch?v=EvRAXJuQrFE)
 
+</details>
 
-### Wikis
+<details>
+ <summary>Wikis</summary>
 
-Resumo dos últimos dias da NLW da Rocketseat.
-
-[Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
+- [Aula 1](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-1-(03-08-2020):-Proffy-Web)
 - [Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
+- [Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
 - [Aula 4](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-4-(06-08-2020)---Estruturando-app-mobile)
 - [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
 
+</details>
 ### GitHub Pages
 
 - [GitHub Pages: Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
