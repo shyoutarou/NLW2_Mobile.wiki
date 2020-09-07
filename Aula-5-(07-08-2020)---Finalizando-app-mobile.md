@@ -37,7 +37,7 @@ Como no projeto Web, crie uma pasta services e dentro dela o arquivo api.ts.
 
 
 O IP que utilizamos é o disponibilizado pelo Metro Bundler abaixo que permite testarmos a aplicação. Lembre-se que sempre que trocar de máquina, deve-se atualizar este número para testar na máquina atual.
-```bash
+```typescript
 192.168.0.101:3333
 ```
 <h1 align="center">
@@ -93,7 +93,7 @@ Feito isso o método é idêntico ao do projeto web:
 
 No botão do WhatsApp vamos aplicar uma técnica conhecida como “Deep Linking” onde uma aplicação abre outra aplicação. Grande parte de aplicação mobile tem um endereço URL em que é possível acessar pelo módulo do React Native Linking:
 
-```bash
+```typescript
 import { View, Image, Text, Linking, AsyncStorage } from 'react-native'; 
 ```
  <h1 align="center">
@@ -103,7 +103,7 @@ import { View, Image, Text, Linking, AsyncStorage } from 'react-native';
 ### Favoritos – Armazenamento Interno
 
 Para armazenamento interno no mobile precisamos instalar um DB pelo:
-```bash
+```typescript
 expo install @react-native-community/async-storage
 ```
  <h1 align="center">
@@ -132,7 +132,7 @@ O favoriteArray.push adiciona o item no Array de favorito, o splice remove o con
 
 Na página TeacherList precisamos de uma variável constante de estado, para acompanhar as mudança no controle salvando a id do professor.
 
-```bash
+```typescript
 const [favorites, setFavorites] = useState<number[]>([]);
 ```
  <h1 align="center">
