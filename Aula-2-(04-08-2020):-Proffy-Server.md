@@ -1,3 +1,25 @@
+### Videos Youtube
+2. Trilha OmniStack
+- [Trilha OmniStack Aula 2](https://www.youtube.com/watch?v=TjUO72eAtog)
+- [Trilha OmniStack Aula 4](https://www.youtube.com/watch?v=_sZzCcf87j0)
+- [Trilha OmniStack Aula 5](https://www.youtube.com/watch?v=EvRAXJuQrFE)
+
+
+### Wikis
+
+Resumo dos últimos dias da NLW da Rocketseat.
+
+[Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
+- [Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
+- [Aula 4](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-4-(06-08-2020)---Estruturando-app-mobile)
+- [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
+
+### GitHub Pages
+
+[GitHub Pages: Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
+[GitHub Pages Web](https://shyoutarou.github.io/NLW2_Web/)
+
+
 ## FLUXO DESENVOLVIMENTO REACT
 
 É explicado o fluxo normal de aplicações, as funções Front e Back-End. A diferença do modelo MVC (carregava tudo a cada Refresh) e o modelo SPA (Single Page Application). Explicado que está se utilizando o Node.js pois permite utilizar a mesma linguagem, Typescript e React, para escrever o Front o Back e o mobile.
